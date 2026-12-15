@@ -24,6 +24,10 @@ pre-launch is the one thing that could genuinely change the traffic
 picture — but that's a bet on the next 90 days, not a guarantee, and the
 decision point is real if it doesn't pan out.
 
+## Standing note (2026-12-15)
+
+**Chris is away from the site through 1/1/27 — moving apartments 12/28/26, heads-down at work, holidays, and just finished writing his first book.** Not an incident, his call. Daily checklist keeps running at his request (he'd rather get the download than not), but don't expect any action on open items during this window — carry everything forward as normal, no extra escalation. Resume treating this as a normal-tempo period after 1/1/27.
+
 ## 🚨 Urgent
 - [x] ~~**ALL standing auto-posting intentionally DISABLED 2026-11-18 (Last Drive day).**~~ — The 3-post farewell repeat trigger reached its own cutoff (all timezones rolled to 2026-11-19) and self-disabled cleanly (confirmed `"enabled":false`). Breaking Article (7+) and Draft Digest (4-6) routines resumed normal operation overnight — see news-scan entries below. Streamer Shoutout Rotation and the multilingual Xbox/PS/PC how-to-join campaign remain PERMANENTLY off per Chris's 11-18 call (Last Drive is over, not a pause). Daily Countdown (Editor/Trevor) is moot now — no more "days out" to count down.
 - [ ] **Google Cloud billing past-due notice for project "56vicelane-ops" (vicelane-ops-502900), received 2026-12-01 — still not actioned, needs Chris.** No response yet on what this project is or whether it's safe to ignore. Billing account `01E491-74D53A-ECFDE8`, manage link: `console.cloud.google.com/billing/01E491-74D53A-ECFDE8/manage?project=vicelane-ops-502900`.
