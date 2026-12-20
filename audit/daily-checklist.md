@@ -1,6 +1,6 @@
 # 56ViceLane — Daily Checklist
 
-**Generated:** 2026-12-19 (Central Time) — 30 days after GTA6 launch
+**Generated:** 2026-12-20 (Central Time) — 31 days after GTA6 launch
 **How this works:** one list, updated daily. Check things off yourself by
 editing this file (change `- [ ]` to `- [x]`), or tell me and I'll check
 them off. Each day I regenerate this — anything still unchecked carries
@@ -33,7 +33,7 @@ decision point is real if it doesn't pan out.
 ## 🚨 Urgent
 - [x] ~~**ALL standing auto-posting intentionally DISABLED 2026-11-18 (Last Drive day).**~~ — The 3-post farewell repeat trigger reached its own cutoff (all timezones rolled to 2026-11-19) and self-disabled cleanly (confirmed `"enabled":false`). Breaking Article (7+) and Draft Digest (4-6) routines resumed normal operation overnight — see news-scan entries below. Streamer Shoutout Rotation and the multilingual Xbox/PS/PC how-to-join campaign remain PERMANENTLY off per Chris's 11-18 call (Last Drive is over, not a pause). Daily Countdown (Editor/Trevor) is moot now — no more "days out" to count down.
 - [ ] **Google Cloud billing past-due notice for project "56vicelane-ops" (vicelane-ops-502900), received 2026-12-01 — still not actioned, needs Chris.** No response yet on what this project is or whether it's safe to ignore. Billing account `01E491-74D53A-ECFDE8`, manage link: `console.cloud.google.com/billing/01E491-74D53A-ECFDE8/manage?project=vicelane-ops-502900`.
-- [ ] **🔴 LIVE INCIDENT, now 31+ days in: n8n / Hetzner hosting outage, started during/after Last Drive 2026-11-18, STILL unresolved as of this checklist run (2026-12-19 ~13:00 UTC).** No change — n8n connector still needs Chris to sign in again, no update from Hetzner's ticket **2026111803038648**, n8n Cloud rebuild still hasn't started. Not escalating further day-to-day during Chris's break — this and the GCP item below are both good candidates to pick back up around 1/5/27.
+- [ ] **🔴 LIVE INCIDENT, now 32+ days in: n8n / Hetzner hosting outage, started during/after Last Drive 2026-11-18, STILL unresolved as of this checklist run (2026-12-20 ~13:00 UTC).** No change — n8n connector still needs Chris to sign in again, no update from Hetzner's ticket **2026111803038648**, n8n Cloud rebuild still hasn't started. Not escalating further day-to-day during Chris's break — this and the GCP item below are both good candidates to pick back up around 1/5/27.
 - [ ] **Partial data-loss mitigation ongoing: `audit/recovered-contacts.md`** — running log of Last Drive contact info/usernames Chris is manually pulling from Discord screenshots. Still just 2 entries (KiraMarxs, Uzzywuzzy) — no new ones sent since 2026-11-19. Keep appending as Chris sends more.
 - [ ] **Farewell "Super Farewell to GTAV" video — Chris wants it, full participant list for credits not yet pulled/delivered, 2026-11-18.** Still blocked on the outage above. Pull the signups export the moment n8n (old or new) is reachable and authenticated; he's gathering Discord member/leader screenshots himself in the meantime.
 - [x] ~~**news-scan.yml cron stalls.**~~ — **Third clean day running, 2026-12-18→19**: 8+ runs, every gap well under 5hrs, no stalls. Treating this as genuinely recovered now rather than a streak of luck — will only re-flag if it regresses.
