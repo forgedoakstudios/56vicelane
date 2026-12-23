@@ -5,6 +5,96 @@ Working branch: `claude/56vicelane-gta6-dev-37dq4z`. Production deploys from `ma
 
 ---
 
+## Growth / retention idea backlog (freestyled with Chris, 2026-12-22/23)
+
+Brainstormed during Chris's holiday break, ahead of the 1/5/27 restart and
+GTA6 Online's launch. Tiered by impact-vs-effort, plus a separate "wild
+ideas" bucket. Nothing here is built yet — this is the idea list to work
+from once active development resumes.
+
+### 🔴 Must-haves
+- **Countdown-to-Online-launch campaign** — re-run the Last Drive countdown
+  playbook (daily posts, escalating hype, Discord events) for GTA6 Online's
+  actual launch. Proven format, just needs re-pointing.
+- **"GTA6 Online Day One" hub page** — single bookmarkable page: real-time
+  news feed, server status tracker, patch notes mirror, bugs-players-are-
+  hitting roundup. The one URL people refresh obsessively during launch week.
+- **First Session Survival Guide** — practical, searchable content (best
+  starting missions, economy tips, griefing avoidance) published the moment
+  servers are stable, not days later. First-mover SEO win, writes itself
+  from the existing news-scan pipeline.
+- **Revive Drive Leads as "Crew Leaders"** — same social structure that
+  worked for Last Drive, repointed at GTA6 Online crews. Reactivates your
+  most engaged people with zero new infra needed.
+- **Crew Finder board, posted pre-launch** — platform/region/playstyle
+  matching board live *before* there's anything to play, so people have a
+  reason to show up early.
+- **New player onboarding flow for Discord** — auto-DM or welcome-channel
+  sequence that gets someone from "just joined" to "posted something" fast.
+  Biggest free leak-plug available.
+
+### 🟡 Possible
+- Specialist writers (Marcus/Julian/Ezra/Camille/Reg) get real archive
+  pages + their own RSS, not just narrative bylines.
+- `#clips` Discord channel with a reaction-threshold auto-pin bot.
+- Level/role system tied to Discord activity + event participation.
+- Live launch-night Discord watch party (mirrors Last Drive energy).
+- Online-milestone Wall of Honor (same infra, new meaning post-launch).
+- Short-form video clips built from news-scan breaking articles (TikTok/
+  Shorts) — the writing's already done, just needs a video wrapper.
+- Monthly public "state of the community" post — real numbers + shoutouts,
+  same substance as the daily checklist but written for the audience.
+- Informal invite-leaderboard recognition in Discord (no prizes needed).
+
+### 🟢 Maybe / low priority
+- Living "GTA5 vs GTA6" comparison page, updated as features confirm.
+- User-submitted screenshot/clip gallery with a weekly "best of."
+- "Which crew are you" quiz-style page (cheap evergreen traffic).
+- Weekly scheduled no-agenda Discord voice hour.
+- Co-host launch coverage with active community members.
+- Weekly lore/easter-egg trivia post.
+- Streak-based perks extended from site visits to Discord activity.
+- Seasonal/limited nameplate drops tied to real in-game events.
+- Cross-post Trevor's Take as standalone threads once a real X path exists.
+- Direct outreach to mid-size GTA creators for shoutout-for-shoutout swaps.
+- Dead-simple email capture during high-traffic news spikes.
+
+### Outside the box
+1. "Ask the Archive" lore chatbot trained on the site's own 70+ articles,
+   answering in Trevor's or The Editor's voice.
+2. "Vice City rumor tracker" — a public confidence-meter leaderboard of
+   unconfirmed community rumors, resolved publicly as things confirm/debunk.
+3. Mail physical stickers/plates to the top 10-20 most active Discord
+   members — tiny real cost, disproportionate loyalty payoff.
+4. Fan-submitted "13 Years Later" oral history page — one quote/story per
+   submitter on what GTA meant to them. Emotionally sticky, free content.
+5. Launch-week prediction pool (first server crash time, first glitch
+   found, day-one player count) — pure bragging rights, public leaderboard.
+6. A public-facing "today in numbers" bot post — a stripped, public version
+   of the internal daily-checklist tracking, as a transparency feature.
+7. Content-swap partnership with a GTA wiki/fan-archive project — original
+   reporting for them, backlink/referral traffic for us.
+8. Ambient "Vice City commute" radio stream embedded on-site (DJ banter +
+   music loop) — pure vibe/branding differentiation, nobody else runs this.
+9. "Adopt a Crew Leader" sponsorship micro-program — social-credit backing
+   (no money), crews compete for backers, turns leaders into mini-influencers.
+10. Embeddable countdown-clock widget for other people's stream overlays/
+    Discord statuses — spreads the brand onto other channels for free.
+11. "Night shift" coverage persona for the 2am-6am UTC crowd — genuinely
+    underserved niche, low competition from US-centric fan sites.
+12. Trevor's Take as a short recurring audio bit (TTS read-aloud + theme
+    sting) — the text already exists, audio has its own discovery channels.
+13. Anonymous Discord "confession booth" channel/form — low-effort,
+    high-engagement UGC format that works almost everywhere it's tried.
+14. "13 years of launches" anniversary content calendar tied to real past
+    GTA release dates — guaranteed content for weeks with no real news.
+15. **[Chris's pick]** Browser bookmarklet/extension that badges/notifies
+    when breaking news hits the site — keeps 56ViceLane in the toolbar
+    instead of relying on people remembering to check back. Start as a
+    simple bookmarklet, build the real extension if it sticks.
+
+---
+
 ## Overnight report card (2026-07-27 → 2026-07-28)
 
 **Airtable → n8n Data Table migration: build phase complete.** Full detail
