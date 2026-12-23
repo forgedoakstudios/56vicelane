@@ -34,6 +34,21 @@ from once active development resumes.
   Biggest free leak-plug available.
 
 ### 🟡 Possible
+- **Random activity "buddy finder" matchmaker (Chris's idea, 2026-12-23).**
+  Discord-bot-first, site shows live status. Per-activity queues (`/queue
+  drag-race`, `/queue fishing`, `/queue heist`, etc.) rather than one
+  combined pool — matching on specific intent, not just "anyone." Reuses
+  existing signup fields (platform/region/gamertag) and the Last Drive-style
+  matching backend — no new data collection needed. Configurable group size
+  per activity (drag race 2-8, fishing maybe 1-on-1, heists locked to exact
+  crew sizes). Entries auto-expire (~30-60 min) with a bot ping on match, and
+  an auto-created temp voice channel/group DM removes the awkward "ok now
+  what" moment. Site shows live queue counts ("4 waiting for drag race right
+  now") as a FOMO/visibility hook pulling site traffic into Discord action.
+  Completed matches could feed the existing points/Wall-of-Honor system.
+  Recurring-use pattern (people return whenever they want to play) makes
+  this a stronger retention mechanic than one-time signup flows like Last
+  Drive was.
 - Specialist writers (Marcus/Julian/Ezra/Camille/Reg) get real archive
   pages + their own RSS, not just narrative bylines.
 - `#clips` Discord channel with a reaction-threshold auto-pin bot.
